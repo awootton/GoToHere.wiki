@@ -1,0 +1,1 @@
+Install nodejs. For me it's: brew install node There are instructions for most platforms.
