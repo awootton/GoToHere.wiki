@@ -19,7 +19,9 @@ Example. In a terminal type:
 
 Which is netcat to the server. Then:
 
-```C token "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiSldUIn0.eyJleHAiOjE2NTEyODUzMzMsImlzcyI6Il85c2giLCJqdGkiOiJTVnJTNUlBYy03eklyNDgxMU1JeEYydDkiLCJpbiI6MTAwMDAwMCwib3V0IjoxMDAwMDAwLCJzdSI6MjAwMDAwLCJjbyI6MjAwMDAwLCJ1cmwiOiJrbm90ZnJlZS5uZXQifQ.wXgyiPWM7xNnpL_Ihvs3reCsRKWZC0zqIVPrbMPe30h20vHpiBn8jbtw_mcAaHe3mJdCbXgXkY7u_nIgO7C7Cg"```
+```
+C token "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiSldUIn0.eyJleHAiOjE2NTEyODUzMzMsImlzcyI6Il85c2giLCJqdGkiOiJTVnJTNUlBYy03eklyNDgxMU1JeEYydDkiLCJpbiI6MTAwMDAwMCwib3V0IjoxMDAwMDAwLCJzdSI6MjAwMDAwLCJjbyI6MjAwMDAwLCJ1cmwiOiJrbm90ZnJlZS5uZXQifQ.wXgyiPWM7xNnpL_Ihvs3reCsRKWZC0zqIVPrbMPe30h20vHpiBn8jbtw_mcAaHe3mJdCbXgXkY7u_nIgO7C7Cg"
+```
 
 Which is Connect and then an access token. (the one above might even work) Then:
 
@@ -32,7 +34,6 @@ Now, in a different terminal window:
 ```
 nc localhost 7465
 C token "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiSldUIn0.eyJleHAiOjE2NTEyODUzMzMsImlzcyI6Il85c2giLCJqdGkiOiJTVnJTNUlBYy03eklyNDgxMU1JeEYydDkiLCJpbiI6MTAwMDAwMCwib3V0IjoxMDAwMDAwLCJzdSI6MjAwMDAwLCJjbyI6MjAwMDAwLCJ1cmwiOiJrbm90ZnJlZS5uZXQifQ.wXgyiPWM7xNnpL_Ihvs3reCsRKWZC0zqIVPrbMPe30h20vHpiBn8jbtw_mcAaHe3mJdCbXgXkY7u_nIgO7C7Cg"
-
 P a-channel anon "hello world"
 ```
 and the first window will receive the message. 
