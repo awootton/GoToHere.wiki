@@ -36,7 +36,7 @@ nc localhost 7465
 C token "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiSldUIn0.eyJleHAiOjE2NTEyODUzMzMsImlzcyI6Il85c2giLCJqdGkiOiJTVnJTNUlBYy03eklyNDgxMU1JeEYydDkiLCJpbiI6MTAwMDAwMCwib3V0IjoxMDAwMDAwLCJzdSI6MjAwMDAwLCJjbyI6MjAwMDAwLCJ1cmwiOiJrbm90ZnJlZS5uZXQifQ.wXgyiPWM7xNnpL_Ihvs3reCsRKWZC0zqIVPrbMPe30h20vHpiBn8jbtw_mcAaHe3mJdCbXgXkY7u_nIgO7C7Cg"
 P a-channel anon "hello world"
 ```
-and the first window will receive the message. 
+and the first window will receive the message. It really is that simple. The binary versions and the mqtt are more general but work the same. 
 
 See FillPacket in [packets.go](https://github.com/awootton/knotfreeiot/blob/master/packets/packets.go) where there is an enumeration of packet types.
 
