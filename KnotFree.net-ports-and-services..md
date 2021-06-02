@@ -6,6 +6,8 @@ port 1883 is mqtt. (needs example)
 
 port 7465 is a [text based version](https://github.com/awootton/GoToHere/wiki/Text-based-knot-free-protocol-on-port-7465) of the knotfree protocol. You can literally netcat into the service and issue commands.  
 
+Port 8384 serves the binary knotfree protocol. 
+
 port 9102 serves metrics at http://knotfree.net:9102/metrics
 
 
