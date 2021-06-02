@@ -8,6 +8,4 @@ port 7465 is a [text based version](https://github.com/awootton/GoToHere/wiki/Te
 
 Port 8384 serves the binary knotfree protocol. 
 
-port 9102 serves metrics at http://knotfree.net:9102/metrics
-
 
