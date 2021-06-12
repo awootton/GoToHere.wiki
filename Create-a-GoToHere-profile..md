@@ -1,5 +1,5 @@
 At a conventional social network one must sign in with the server. GoToHere doesn't have a server.
-Instead of 'signing up' we will run it on your laptop. For: windows, osx, linux etc. but not mobile. For mobile there will be a app. Follow gotohere on [Twitter](https://twitter.com/GotohereC?ref_src=twsrc%5Etfw") or (Facebook)[https://www.facebook.com/Go-To-Here-Inc-102357148742785] to receive announcements. 
+Instead of 'signing up' we will run it on your laptop. For: windows, osx, linux etc. but not mobile. For mobile there will be a app. Follow gotohere on [Twitter](https://twitter.com/GotohereC?ref_src=twsrc%5Etfw") or [Facebook](https://www.facebook.com/Go-To-Here-Inc-102357148742785) to receive announcements. 
 
 The overview:
 
