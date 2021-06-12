@@ -1,1 +1,15 @@
-tbd. 6/2/21
+At a conventional social network one must sign in with the server. GoToHere doesn't have a server.
+Instead of 'signing up' we will run it on your laptop. 
+
+The overview:
+
+*  Install git
+*  Install node
+*  git clone the GoToHere repo. ie ```git clone git@github.com:awootton/GoToHere.git```
+*  cd to the new directory. ie ```cd gotohere```
+*  Optional but recommended: start vs-code ```code .``` and do the rest from there.
+*  Edit the config in the directory 'data'. (this part needs work)
+*  Build the project. ie ```yarn build```
+*  Start the server. ie ```yarn server```
+
+If all is well then visit http://your_name_here.gotohere.com and see your profile. 
